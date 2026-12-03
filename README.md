@@ -1053,6 +1053,7 @@ The following sources are useful starting points for verifying platform capabili
 - [NVIDIA — Physical AI and Robotics](https://www.nvidia.com/en-us/industries/robotics/)
 - [NVIDIA — Global Robotics Leaders and Physical AI, March 2026](https://nvidianews.nvidia.com/news/nvidia-and-global-robotics-leaders-take-physical-ai-to-the-real-world)
 - [NVIDIA — Open Physical AI Tools and Skills, June 2026](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Releases-Major-Collection-of-Open-Source-Agent-Tools-and-Skills-for-Physical-AI/default.aspx)
+- [Awesome Embodied AI — bilingual robotics resource index](https://github.com/fendouai/awesome-embodied-ai) — CC0 1.0 list data.
 - [Hugging Face — LeRobot](https://github.com/huggingface/lerobot)
 - [Physical Intelligence — openpi](https://github.com/Physical-Intelligence/openpi)
 - [OpenVLA](https://github.com/openvla/openvla)
